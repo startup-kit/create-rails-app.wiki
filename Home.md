@@ -1,1 +1,3 @@
-Welcome to the create-rails-app wiki!
+- [ ] モデルの `dependent` の `destroy` と `delete_all` の挙動を確認する
+- [ ] 保存するもののバリデーション処理はどこでするべきか考える
+- [ ] service 層の create や update の処理を整理
