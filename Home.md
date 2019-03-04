@@ -1,5 +1,20 @@
 > Current README. Because original DB is updated fluently
 
+## Deploy
+
+### on Heroku
+
+```
+
+```
+
+1. Create a new pipeline
+1. 
+
+### on Elastic Beanstalk
+
+
+
 
 ```
 docker-compose run web rails new . --force --skip-bundle --skip-yarn --skip-coffee --no-deps --database=postgresql
