@@ -78,8 +78,3 @@ services:
 - [Docker development best practices](https://docs.docker.com/develop/dev-best-practices/)
 - [ShellCheck](https://www.shellcheck.net/)
 - https://github.com/ledermann/docker-rails
-
-## License
-
-Create Rails App © Sam Yamashita. Released under the [MIT](LICENSE)<br/>
-Authored and maintained by Sam Yamashita with help from [contributors](https://github.com/sotayamashita/create-rails-app/contributors).
