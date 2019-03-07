@@ -1,4 +1,9 @@
-> Current README. Because original DB is updated fluently
+> Current README. Because original README is updated fluently
+
+```bash
+git clone git@github.com:startup-kit/create-rails-app.git
+```
+
 
 ## Deploy
 
