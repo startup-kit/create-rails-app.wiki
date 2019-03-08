@@ -1,5 +1,21 @@
 > Current README. Because original README is updated fluently
 
+# create-rails-app [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-green.svg)](https://github.com/startup-kit/create-rails-app/pulls)
+
+## Setup
+**Required software**
+
+- Docker: https://docs.docker.com/install/
+
+
+
+
+
+----
+<br><br><br><br>
+
+## 
+
 ```bash
 git clone git@github.com:startup-kit/create-rails-app.git
 ```
