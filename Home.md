@@ -8,6 +8,11 @@
 - Docker: https://docs.docker.com/install/
 
 
+## License
+
+Create Rails App © Sam Yamashita. Released under the [MIT](LICENSE)<br/>
+Authored and maintained by Sam Yamashita with help from [contributors](https://github.com/sotayamashita/create-rails-app/contributors).
+
 
 
 <br><br><br><br>
