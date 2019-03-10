@@ -7,9 +7,13 @@
 
 - Docker: https://docs.docker.com/install/
 
+That's it :sparkles:
+
 ## Tips
 
 ### Replacing the Rails Asset Pipeline with Webpack
+
+TODO
 
 ## License
 
