@@ -7,9 +7,12 @@
 
 - Docker: https://docs.docker.com/install/
 
-That's it :sparkles:
 
 ## Build
+
+```
+git clone git@github.com:startup-kit/create-rails-app.git
+```
 
 ## Miscellaneous
 
