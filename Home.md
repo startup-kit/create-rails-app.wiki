@@ -9,7 +9,7 @@
 
 That's it :sparkles:
 
-## Building
+## Build
 
 ## Miscellaneous
 
