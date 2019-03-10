@@ -9,6 +9,8 @@
 
 That's it :sparkles:
 
+## Building
+
 ## Miscellaneous
 
 ### Replacing the Rails Asset Pipeline with Webpack
