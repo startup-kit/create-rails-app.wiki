@@ -38,7 +38,7 @@ default: &default
 
 test:
   <<: *default
-  host: <%= ENV["PGHOST"] || db %>
+  host: <%= ENV["PGHOST"] || "db" %>
   database: <YOUR APP>_test
 ```
 
