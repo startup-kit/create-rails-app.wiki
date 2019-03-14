@@ -20,6 +20,30 @@ git clone git@github.com:startup-kit/create-rails-app.git
 
 TODO
 
+### Test with Circle CI
+
+Setup:
+
+```
+$ cat config/database.yml
+default: &default
+  adapter: postgresql
+  encoding: utf8
+  host: db
+  username: postgres
+  password:
+  # For details on connection pooling, see Rails configuration guide
+  # http://guides.rubyonrails.org/configuring.html#database-pooling
+  pool: <%= ENV.fetch("RAILS_MAX_THREADS") { 5 } %>
+
+test:
+  <<: *default
+  host: <%= ENV["PGHOST"] || db %>
+  database: <YOUR APP>_test
+```
+
+see: 
+
 ## License
 
 Create Rails App © Sam Yamashita. Released under the [MIT](LICENSE)<br/>
