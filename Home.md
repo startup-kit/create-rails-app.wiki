@@ -14,6 +14,12 @@
 git clone git@github.com:startup-kit/create-rails-app.git
 ```
 
+## Deploy
+
+### Before release
+
+- https://github.com/ankane/secure_rails
+
 ## Miscellaneous
 
 ### Replacing the Rails Asset Pipeline with Webpack
