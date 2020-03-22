@@ -36,16 +36,12 @@ TODO
 ### Code of Conduct
 ### Semantic Versioning
 ### Bugs
-**Find Known Issues**
+**Find Known Issues**<br/>
 **Reporting New Issues**
 
 
 
-
-
-
-
-
+<br/><br/><br/><br/><br/><br/><br/><br/><br/>
 -----
 
 > Current README. Because original README is updated fluently
