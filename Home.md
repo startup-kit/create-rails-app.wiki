@@ -1,6 +1,43 @@
 
-## Meta data
+## Metadata
+TODO 
 
+## External dependency
+TODO
+
+## Internal dependency
+TODO
+
+## Technology stack
+TODO
+
+## Codebase Overview
+### Directory structure
+
+```
+.
+├── app
+│   ├── assets
+│   ├── javascript
+│   ├── controllers
+│   ├── jobs
+│   ├── mailers
+│   ├── models
+│   ├── helpers
+│   ├── views
+│   ├── decorators ... The object-oriented layer of presentation logic
+│   ├── services   ... Refactor fat ActiveRecord models and 
+│   └── validators ... Custom validations class
+└── lib
+    └──<Code name> ... Unrelated code from application logic. E.g) API client or utility class
+```
+
+## Contributing guide
+### Code of Conduct
+### Semantic Versioning
+### Bugs
+**Find Known Issues**
+**Reporting New Issues**
 
 
 
