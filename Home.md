@@ -1,3 +1,16 @@
+
+## Meta data
+
+
+
+
+
+
+
+
+
+-----
+
 > Current README. Because original README is updated fluently
 
 # create-rails-app [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-green.svg)](https://github.com/startup-kit/create-rails-app/pulls)
